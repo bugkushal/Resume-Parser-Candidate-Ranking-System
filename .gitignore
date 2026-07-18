@@ -1,0 +1,40 @@
+# ==========================
+# Python-generated files
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# Virtual Environment
+# ==========================
+.venv/
+
+# ==========================
+# Environment Variables
+# ==========================
+.env
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+
+# ==========================
+# Operating System Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/
