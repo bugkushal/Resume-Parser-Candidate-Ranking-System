@@ -123,7 +123,7 @@ The project follows the Single Responsibility Principle by assigning one respons
 Clone the repository.
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/bugkushal/Resume-Parser-Candidate-Ranking-System/tree/main
 cd resume_parser
 ```
 

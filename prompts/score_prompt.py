@@ -1,17 +1,33 @@
 def build_score_prompt(job, resume, schema):
 
     return f"""
-    Compare
+You are a resume ranking assistant.
 
-    JOB
+Compare the resume with the job description.
 
-    {job.model_dump_json(indent=2)}
+Return ONLY valid JSON.
 
-    RESUME
+Your response must follow this schema:
 
-    {resume.model_dump_json(indent=2)}
+{schema}
 
-    Return
+Requirements:
+- Calculate a match score between 0 and 1.
+- Identify matched skills.
+- Identify missing skills.
+- Identify relevant education.
+- Identify relevant projects.
+- Provide a brief hiring summary in 1-2 sentences.
+Generate a brief recruiter summary.
 
-    {schema}
-    """
+The summary should:
+- Mention strongest candidate qualities
+- Mention important missing skills
+- Be 1-2 sentences only"
+
+Job Description:
+{job}
+
+Resume:
+{resume}
+"""

@@ -31,7 +31,7 @@ class ResumeScorer:
 
                     "role": "user",
 
-                    "content": prompt
+                    "content": "Return JSON.\n" + prompt
 
                 }
 

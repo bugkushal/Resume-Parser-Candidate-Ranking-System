@@ -1,34 +1,18 @@
 from pydantic import BaseModel
+from typing import List
 
-class Experience(BaseModel):
 
-    company: str | None = None
-
-    role: str | None = None
-
-    duration: str | None = None
-
-    description: str | None = None
-
-    skills_used: list[str] = []
+class Project(BaseModel):
+    name: str
+    description: str
+    tools: List[str]
 
 
 class Resume(BaseModel):
-
-    name: str | None = None
-
-    email: str | None = None
-
-    phone: str | None = None
-
-    total_experience_years: float | None = None
-
-    skills: list[str] = []
-
-    experiences: list[Experience] = []
-
-    education: list[str] = []
-
-    projects: list[str] = []
-
-    certifications: list[str] = []
+    name: str
+    email: str
+    phone: str
+    skills: List[str]
+    education: List[str]
+    experience: List[str]
+    projects: List[Project]
